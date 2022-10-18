@@ -1,3 +1,1 @@
 # Welcome to the dotnetcore-hello-world wiki!
-
-** //Welcome to the dotnetcore-hello-world wiki!
