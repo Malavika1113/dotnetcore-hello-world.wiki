@@ -1,5 +1,5 @@
 
 |         | DEV                    | TEST                      | STG                   | HOTFIX                | PROD                   |
 | App 1   | App1DevVersion-1.2.5   | App1TESTVersion-1.2.3     | App1STGVersion-1.2.5  | App1HOTVersion-1.2.3  | App1PRODVersion-1.2.3  |
-| App 2   |                        |                           |                       |                       |                        |
-| App 3   |                        |                           |                       |                       |                        |            
+| App 2   | App2DevVersion-1.2.1   | App2TESTVersion-1.2.3     | App2STGVersion-1.2.5  | App2HOTVersion-1.2.3  | App2PRODVersion-1.2.3  |
+| App 3   | App3DevVersion-1.2.1   | App3TESTVersion-1.2.3     | App3STGVersion-1.2.5  | App3HOTVersion-1.2.3  | App3PRODVersion-1.2.3  |
